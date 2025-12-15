@@ -1,17 +1,5 @@
-﻿using System.Buffers.Binary;
-using System.Collections.Concurrent;
-using System.Globalization;
-using System.Data.SqlClient;
-using System.Threading;
-using System.Text.Json;
-//using SabreTools.Hashing;
-using System.IO.Hashing;
+﻿using System.Collections.Concurrent;
 using System.Security.Cryptography;
-using System.Text;
-using System.Text.Json.Serialization;
-using Cysharp.Collections;
-using CsvHelper;
-
 public class every4ByteCrc32
 {
     //public static NativeMemoryArray<uint> foundHashes { get; set; }
